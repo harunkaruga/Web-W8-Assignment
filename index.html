@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav>
+      <div class="logo">MySite</div>
+      <button id="menu-toggle">☰</button>
+      <ul id="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero" class="hero">
+    <div class="hero-content fade-in">
+      <h1>Welcome to My Portfolio</h1>
+      <p>I build websites and software solutions.</p>
+      <a href="#about" class="btn">Learn More</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about fade-in">
+    <div class="container">
+      <h2>About Me</h2>
+      <p>I’m Harun, a software developer with a passion for building digital solutions.</p>
+      <img src="images/about.jpg" alt="About me image">
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="services fade-in">
+    <div class="container">
+      <h2>Services</h2>
+      <div class="service-grid">
+        <div class="service">
+          <h3>Web Design</h3>
+          <p>Modern and responsive designs for all devices.</p>
+        </div>
+        <div class="service">
+          <h3>Development</h3>
+          <p>Custom web apps with HTML, CSS, JS, and more.</p>
+        </div>
+        <div class="service">
+          <h3>Banking + Tech</h3>
+          <p>Fintech solutions combining finance and technology.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio" class="portfolio fade-in">
+    <div class="container">
+      <h2>My Work</h2>
+      <div class="portfolio-grid">
+        <img src="images/project1.jpg" alt="Project 1">
+        <img src="images/project2.jpg" alt="Project 2">
+        <img src="images/project3.jpg" alt="Project 3">
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact fade-in">
+    <div class="container">
+      <h2>Contact Me</h2>
+      <form id="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit" class="btn">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Harun Karuga | Built with HTML, CSS, and JavaScript</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

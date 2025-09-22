@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio - MySite</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Header & Navigation -->
+  <header>
+    <nav>
+      <div class="logo"><a href="index.html">MySite</a></div>
+      <button id="menu-toggle" aria-label="Toggle menu">☰</button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html" class="active">Portfolio</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="portfolio fade-in">
+      <h1>My Portfolio</h1>
+      <p>Selected projects and case studies — click any image to view details.</p>
+
+      <div class="portfolio-grid">
+        <figure class="portfolio-item">
+          <img src="images/sample1.jpg" alt="Project 1">
+          <figcaption>
+            <h3>Project One</h3>
+            <p>Responsive website for a small business.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="portfolio-item">
+          <img src="images/sample2.jpg" alt="Project 2">
+          <figcaption>
+            <h3>Project Two</h3>
+            <p>Brand identity and landing page.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="portfolio-item">
+          <img src="images/sample3.jpg" alt="Project 3">
+          <figcaption>
+            <h3>Project Three</h3>
+            <p>Interactive app prototype and dashboard.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="portfolio-item">
+          <img src="images/sample4.jpg" alt="Project 4">
+          <figcaption>
+            <h3>Project Four</h3>
+            <p>Marketing campaign visuals and assets.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 MySite | Built with HTML, CSS & JavaScript</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
